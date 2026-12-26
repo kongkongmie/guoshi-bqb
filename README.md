@@ -39,3 +39,11 @@ https://cdn.jsdelivr.net/gh/kongkongmie/guoshi-bqb@main/
 文件名和扩展名按本地现状保留；其中部分文件虽然以 `.gif` 命名，实际内容是 JPEG、WebP 或 PNG，这是为了不破坏现有模板里的文件名引用。
 
 这是第一版静态资源仓库。后续如果需要，可以再加 `emoji.json` 清单或按类别整理目录；当前先保持旧地址替换最简单。
+
+## 兔子饼的表情包
+
+`tuzibing/` 里的 283 张由 🐰一只兔子饼 整理投稿，经本人同意放在这里给大家用。形象版权归各自原作者，如有不妥请提 issue，会撤下。
+
+```text
+https://cdn.jsdelivr.net/gh/kongkongmie/guoshi-bqb@main/tuzibing/满脸问号.webp
+```
