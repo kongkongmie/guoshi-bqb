@@ -51,3 +51,7 @@ https://cdn.jsdelivr.net/gh/kongkongmie/guoshi-bqb@main/tuzibing/满脸问号.we
 ## 投稿收集
 
 `submissions/` 保存蓝乐园表情包投稿频道收集的表情，2026-12-29 首批 43 张，供蓝图 Live 使用。按表情意思命名，保留动图。作品版权归各自原作者；此处仅整理收录，不主张作品版权，如需撤下请联系维护者或提交 issue。
+
+## 咩卷卷
+
+`miejuanjuan/` 为 @KKM 的原创角色咩卷卷，收录 24 张 240×240 透明表情（原8张的透明适配与新增16张）。原角色及作品归 @KKM，亦可在蓝图 Live 内使用。
